@@ -1,6 +1,6 @@
 Welcome to the CardiacMonitor wiki!
 
-Team Members
+# Team Members
 
 ![Sadman](https://user-images.githubusercontent.com/107655760/176185214-04a4056e-e599-4ea5-a7a7-20d81577e336.jpg)                  ![rupok](https://user-images.githubusercontent.com/107655760/176184057-ad538154-4aea-44b9-978b-8400cea54926.jpg)
 
